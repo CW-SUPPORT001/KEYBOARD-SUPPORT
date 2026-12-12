@@ -1,6 +1,6 @@
 # A60
 
-Official technical documentation and open-source resources for the A60 keyboard.
+Official technical documentation and open-source resources for the A60 PCB for Final Home.
 
 ## PCB
 
